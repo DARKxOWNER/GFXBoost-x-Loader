@@ -1,0 +1,4 @@
+-keep class com.gfxboost.loader.** { *; }
+-keep class * extends android.app.Service
+-keep class * extends android.app.Activity
+-dontwarn com.gfxboost.loader.**
